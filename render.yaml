@@ -1,0 +1,8 @@
+# Konfiguracja wdrożenia na Render (https://render.com) – usługa webowa z server.py
+services:
+  - type: web
+    name: ptasi-dziennik
+    runtime: python
+    plan: free
+    buildCommand: echo "Brak zależności – sam Python"
+    startCommand: python server.py $PORT
